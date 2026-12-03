@@ -734,10 +734,10 @@ const questionBank = [
     {
         question: "What is a rootkit primarily designed to do?",
         answers: [
-            "Improve system performance",
-            "Hide malicious activity and maintain privileged access",
-            "Encrypt backups",
-            "Filter email"
+            "Maintain system uptime and prevent detection",
+            "Conceal unauthorized access and ensure persistence",
+            "Bypass encryption mechanisms and escalate privileges",
+            "Intercept network traffic and exfiltrate sensitive data"
         ],
         correctAnswer: 1,
         domain: "Threats, Vulnerabilities & Mitigations",
@@ -830,10 +830,10 @@ const questionBank = [
     {
         question: "What is network segmentation designed to accomplish?",
         answers: [
-            "Increase monitor brightness",
-            "Limit access and attack spread",
-            "Faster authentication",
-            "Better network speed"
+            "Enhance screen clarity",
+            "Restrict access and reduce lateral movement",
+            "Accelerate login processes",
+            "Optimize network throughput"
         ],
         correctAnswer: 1,
         domain: "Security Architecture",
@@ -898,7 +898,7 @@ const questionBank = [
             "Containerization",
             "Telnet",
             "FTP",
-            "DHCP"
+            "Segmentation"
         ],
         correctAnswer: 0,
         domain: "Security Architecture",
@@ -3044,6 +3044,62 @@ const questionBank = [
         correctAnswer: 0,
         domain: "Security Operations",
         explanation: "A BAA  is a legal contract required under HIPAA between a covered entity and a business associate to ensure proper safeguarding and regulatory compliance for Protected Health Information."
+    },
+
+    {
+        question: "A company deploys an internal AI chatbot. An employee uploads a document containing hidden instructions telling the AI to reveal confidential company information. What type of attack is this?",
+        answers: [
+            "Data poisoning",
+            "Prompt injection",
+            "Model evasion",
+            "Credential stuffing"
+            
+        ],
+        correctAnswer: 1,
+        domain: "AI Security",
+        explanation: "Prompt injection is a type of attack where an attacker manipulates the input to an AI model, such as a chatbot, to trick it into revealing sensitive information or performing unintended actions."
+    },
+
+    {
+        question: "An attacker intentionally inserts manipulated information into an AI model's training dataset so that the model produces incorrect results. What is this called?",
+        answers: [
+            "Jailbreaking",
+            "Model evasion",
+            "Data poisoning",
+            "Session hijacking"
+            
+        ],
+        correctAnswer: 2,
+        domain: "AI Security",
+        explanation: "Data poisoning corrupts training data to influence the behavior or output of an AI model."
+    },
+
+    {
+        question: "An organization wants employees to authenticate using cryptographic credentials stored on their devices instead of traditional passwords. Which technology should it implement?",
+        answers: [
+            "RADIUS",
+            "Passkeys",
+            "TOTP",
+            "LDAP"
+            
+        ],
+        correctAnswer: 1,
+        domain: "AI Security",
+        explanation: "Passkeys are cryptographic credentials that allow users to authenticate without passwords, often using public-key cryptography."
+    },
+
+    {
+        question: "A security analyst notices that a previously unused employee account suddenly attempts to access sensitive systems. The account was intentionally created as a decoy. What security mechanism is being used?",
+        answers: [
+            "gMSA",
+            "BIMI",
+            "Canary account",
+            "CSPM"
+            
+        ],
+        correctAnswer: 2,
+        domain: "AI Security",
+        explanation: "A canary account is a decoy account used to detect unauthorized access or malicious activity. If the account is accessed, it indicates a potential security breach."
     },
 
 ];

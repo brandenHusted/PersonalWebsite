@@ -1003,3 +1003,73 @@
 2026-10-28 14:41:24 - VOO update completed successfully
 2026-10-28 14:41:24 - Finished at 2026-10-28 14:41:24
 2026-10-28 14:41:24 - ============================================================
+2026-11-20 09:40:55 - ============================================================
+2026-11-20 09:40:55 - Starting VOO update
+2026-11-20 09:40:55 - Downloading VOO stock data...
+2026-11-20 09:41:01 - Downloaded 0 rows of data
+2026-11-20 09:41:01 - Connecting to SQL Server...
+2026-11-20 09:41:01 - Connected to SQL Server successfully
+2026-11-20 09:41:01 - ERROR: min() iterable argument is empty
+2026-11-20 09:41:01 - VOO update failed
+2026-11-20 09:41:01 - Finished at 2026-11-20 09:41:01
+2026-11-20 09:41:01 - ============================================================
+2026-11-20 10:27:31 - ============================================================
+2026-11-20 10:27:31 - Starting VOO update
+2026-11-20 10:27:31 - Downloading VOO stock data...
+2026-11-20 10:27:31 - Downloaded 0 rows of data
+2026-11-20 10:27:31 - Connecting to SQL Server...
+2026-11-20 10:27:32 - Connected to SQL Server successfully
+2026-11-20 10:27:32 - ERROR: min() iterable argument is empty
+2026-11-20 10:27:32 - VOO update failed
+2026-11-20 10:27:32 - Finished at 2026-11-20 10:27:32
+2026-11-20 10:27:32 - ============================================================
+2026-11-20 10:29:13 - Downloading latest VOO data...
+2026-11-20 10:29:13 - Downloaded 0 rows of current VOO data
+2026-11-20 10:29:17 - Downloading latest VOO data...
+2026-11-20 10:29:17 - Downloaded 0 rows of current VOO data
+2026-11-20 10:30:49 - Downloading latest VOO data...
+2026-11-20 10:30:50 - Downloaded 6 rows of current VOO data
+2026-11-24 09:40:59 - ============================================================
+2026-11-24 09:40:59 - Starting VOO update
+2026-11-24 09:40:59 - Downloading VOO stock data...
+2026-11-24 09:41:06 - Downloaded 5 rows of data
+2026-11-24 09:41:06 - Connecting to SQL Server...
+2026-11-24 09:41:07 - Connected to SQL Server successfully
+2026-11-24 09:41:07 - Inserted new data for 2026-11-18
+2026-11-24 09:41:07 - Inserted new data for 2026-11-19
+2026-11-24 09:41:07 - Inserted new data for 2026-11-20
+2026-11-24 09:41:07 - Inserted new data for 2026-11-23
+2026-11-24 09:41:07 - Inserted new data for 2026-11-24
+2026-11-24 09:41:07 - Database changes committed
+2026-11-24 09:41:07 - Rows inserted: 5
+2026-11-24 09:41:07 - Rows already existing: 0
+2026-11-24 09:41:07 - VOO update completed successfully
+2026-11-24 09:41:07 - Finished at 2026-11-24 09:41:07
+2026-11-24 09:41:07 - ============================================================
+2026-11-30 10:19:18 - ============================================================
+2026-11-30 10:19:18 - Starting VOO update
+2026-11-30 10:19:18 - Downloading VOO stock data...
+2026-11-30 10:19:22 - Downloaded 0 rows of data
+2026-11-30 10:19:22 - Connecting to SQL Server...
+2026-11-30 10:19:22 - Connected to SQL Server successfully
+2026-11-30 10:19:22 - ERROR: min() iterable argument is empty
+2026-11-30 10:19:22 - VOO update failed
+2026-11-30 10:19:22 - Finished at 2026-11-30 10:19:22
+2026-11-30 10:19:22 - ============================================================
+2026-11-30 14:41:22 - ============================================================
+2026-11-30 14:41:22 - Starting VOO update
+2026-11-30 14:41:22 - Downloading VOO stock data...
+2026-11-30 14:41:28 - Downloaded 5 rows of data
+2026-11-30 14:41:28 - Connecting to SQL Server...
+2026-11-30 14:41:29 - Connected to SQL Server successfully
+2026-11-30 14:41:29 - 2026-11-23 already exists
+2026-11-30 14:41:29 - 2026-11-24 already exists
+2026-11-30 14:41:29 - Inserted new data for 2026-11-25
+2026-11-30 14:41:29 - Inserted new data for 2026-11-27
+2026-11-30 14:41:29 - Inserted new data for 2026-11-30
+2026-11-30 14:41:29 - Database changes committed
+2026-11-30 14:41:29 - Rows inserted: 3
+2026-11-30 14:41:29 - Rows already existing: 2
+2026-11-30 14:41:29 - VOO update completed successfully
+2026-11-30 14:41:29 - Finished at 2026-11-30 14:41:29
+2026-11-30 14:41:29 - ============================================================
