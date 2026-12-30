@@ -225,6 +225,36 @@
             Question 1 of 80
         </div>
 
+        <div id="timerContainer" style="text-align: right; font-size: 1.2rem; font-weight: bold; color: #007BFF;">
+            Time Remaining: <span id="time">40:00</span>
+        </div>
+
+        <script>
+        function startTimer(duration, display) {
+            let timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = 0;
+                    alert("Time is up!");
+                }
+            }, 1000); // Update every second 1 sec = 1000 milliseconds
+        }
+
+        window.onload = function () {
+            const examDuration = 60 * 40; // 40 minutes
+            const display = document.querySelector('#time');
+            startTimer(examDuration, display);
+        };
+        </script>
+
         <div class="progress-container">
             <div class="progress-bar" id="progressBar"></div>
         </div>
@@ -235,7 +265,7 @@
 
         <div id="answersContainer"></div>
 
-        <br>
+        <br />
 
         <button class="secondary" onclick="previousQuestion()">
             Back
@@ -264,7 +294,7 @@
 
         </div>
 
-        <hr>
+        <hr />
 
         <h2>Question Review</h2>
 

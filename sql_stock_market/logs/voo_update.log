@@ -1073,3 +1073,72 @@
 2026-11-30 14:41:29 - VOO update completed successfully
 2026-11-30 14:41:29 - Finished at 2026-11-30 14:41:29
 2026-11-30 14:41:29 - ============================================================
+2026-12-04 09:40:55 - ============================================================
+2026-12-04 09:40:55 - Starting VOO update
+2026-12-04 09:40:55 - Downloading VOO stock data...
+2026-12-04 09:41:02 - Downloaded 5 rows of data
+2026-12-04 09:41:02 - Connecting to SQL Server...
+2026-12-04 09:41:03 - Connected to SQL Server successfully
+2026-12-04 09:41:03 - 2026-11-30 already exists
+2026-12-04 09:41:03 - Inserted new data for 2026-12-01
+2026-12-04 09:41:03 - Inserted new data for 2026-12-02
+2026-12-04 09:41:03 - Inserted new data for 2026-12-03
+2026-12-04 09:41:03 - Inserted new data for 2026-12-04
+2026-12-04 09:41:03 - Database changes committed
+2026-12-04 09:41:03 - Rows inserted: 4
+2026-12-04 09:41:03 - Rows already existing: 1
+2026-12-04 09:41:03 - VOO update completed successfully
+2026-12-04 09:41:03 - Finished at 2026-12-04 09:41:03
+2026-12-04 09:41:03 - ============================================================
+2026-12-04 14:41:20 - ============================================================
+2026-12-04 14:41:20 - Starting VOO update
+2026-12-04 14:41:20 - Downloading VOO stock data...
+2026-12-04 14:41:22 - Downloaded 5 rows of data
+2026-12-04 14:41:22 - Connecting to SQL Server...
+2026-12-04 14:41:22 - Connected to SQL Server successfully
+2026-12-04 14:41:22 - 2026-11-30 already exists
+2026-12-04 14:41:22 - 2026-12-01 already exists
+2026-12-04 14:41:22 - 2026-12-02 already exists
+2026-12-04 14:41:22 - 2026-12-03 already exists
+2026-12-04 14:41:22 - 2026-12-04 already exists
+2026-12-04 14:41:22 - Database changes committed
+2026-12-04 14:41:22 - Rows inserted: 0
+2026-12-04 14:41:22 - Rows already existing: 5
+2026-12-04 14:41:22 - VOO update completed successfully
+2026-12-04 14:41:22 - Finished at 2026-12-04 14:41:22
+2026-12-04 14:41:22 - ============================================================
+2026-12-16 03:42:30 - ============================================================
+2026-12-16 03:42:30 - Starting VOO update
+2026-12-16 03:42:30 - Downloading VOO stock data...
+2026-12-16 03:42:34 - Downloaded 0 rows of data
+2026-12-16 03:42:34 - Connecting to SQL Server...
+2026-12-16 03:42:50 - ERROR: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]Named Pipes Provider: Could not open a connection to SQL Server [2].  (2) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to localhost. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (2)')
+2026-12-16 03:42:50 - VOO update failed
+2026-12-16 03:42:50 - Finished at 2026-12-16 03:42:50
+2026-12-16 03:42:50 - ============================================================
+2026-12-16 09:41:00 - ============================================================
+2026-12-16 09:41:00 - Starting VOO update
+2026-12-16 09:41:00 - Downloading VOO stock data...
+2026-12-16 09:41:08 - Downloaded 5 rows of data
+2026-12-16 09:41:08 - Connecting to SQL Server...
+2026-12-16 09:41:08 - Connected to SQL Server successfully
+2026-12-16 09:41:08 - Inserted new data for 2026-12-10
+2026-12-16 09:41:08 - Inserted new data for 2026-12-11
+2026-12-16 09:41:08 - Inserted new data for 2026-12-14
+2026-12-16 09:41:08 - Inserted new data for 2026-12-15
+2026-12-16 09:41:08 - Inserted new data for 2026-12-16
+2026-12-16 09:41:08 - Database changes committed
+2026-12-16 09:41:08 - Rows inserted: 5
+2026-12-16 09:41:08 - Rows already existing: 0
+2026-12-16 09:41:08 - VOO update completed successfully
+2026-12-16 09:41:08 - Finished at 2026-12-16 09:41:08
+2026-12-16 09:41:09 - ============================================================
+2026-12-29 20:06:19 - ============================================================
+2026-12-29 20:06:19 - Starting VOO update
+2026-12-29 20:06:19 - Downloading VOO stock data...
+2026-12-29 20:06:24 - Downloaded 5 rows of data
+2026-12-29 20:06:24 - Connecting to SQL Server...
+2026-12-29 20:06:40 - ERROR: ('08001', '[08001] [Microsoft][ODBC Driver 18 for SQL Server]Named Pipes Provider: Could not open a connection to SQL Server [2].  (2) (SQLDriverConnect); [08001] [Microsoft][ODBC Driver 18 for SQL Server]Login timeout expired (0); [08001] [Microsoft][ODBC Driver 18 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to localhost. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. (2)')
+2026-12-29 20:06:40 - VOO update failed
+2026-12-29 20:06:40 - Finished at 2026-12-29 20:06:40
+2026-12-29 20:06:40 - ============================================================

@@ -4,12 +4,97 @@ import hmac
 from datetime import date
 from functools import wraps
 from werkzeug.security import check_password_hash
+# fundementals of Python Programming
+# # list [] is a list of items and dictonary is a set of key values {}
+# pop() removes item from dictionary
+"""
+car = {
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 1964
+} car.pop("model") # removes model from the dictionary
+
+to clear dictionary car.clear()
+
+loop through dictionary 
+for y in x.values():
+  print(y)
+
+Insert the missing part to loop through the keys and values of all nested dictionaries:
+
+
+a = {'name' : 'John', 'age' : 20}
+b = {'name' : 'May', 'age' : 23}
+customers = {'c1' : a, 'c2' : b}
+for x, obj in customers.items(): Items() is the answer
+  print(x)
+    
+  for y in obj:
+    print(y + ':', obj[y])
+
+    What is the main purpose of a decorator in Python?
+To wrap a function and extend/modify its behavior without changing its source
+
+x = 300
+def myfunc():
+  global x
+  x = 200
+myfunc()
+print(x)
+
+what will print? (200 indentation matters but global x makes x globally 200)
+
+A Python lambda is a small, anonymous function defined with the lambda keyword, taking any number of arguments but containing only one expression whose result is returned automatically
+
+interview example (was okay)
+class VendingMachine:
+    def __init__(self):
+        # Internal dictionary to store items: slot_id -> {name, quantity}
+        self._items = {}
+
+    # Getter: retrieve the item for a given slot
+    def get_item(self, slot_id):
+        Return the item details for the given slot, or None if not found.
+        return self._items.get(slot_id)
+
+    # Setter: update the item for a given slot
+    def set_item(self, slot_id, name, quantity):
+        Update or create the item for the given slot.
+        self._items[slot_id] = {"name": name, "quantity": quantity}
+
+    # Example: remove an item (optional)
+    def remove_item(self, slot_id):
+        if slot_id in self._items:
+            del self._items[slot_id]
+
+    # Example: restock an item
+    def restock_item(self, slot_id, quantity):
+        if slot_id in self._items:
+            self._items[slot_id]["quantity"] += quantity
+        else:
+            self.set_item(slot_id, self._items[slot_id]["name"], quantity)
+
+# Example usage
+vm = VendingMachine()
+
+# Add an item
+vm.set_item("A1", "Coke", 10)
+print(vm.get_item("A1"))  # {'name': 'Coke', 'quantity': 10}
+
+# Restock
+vm.restock_item("A1", 5)
+print(vm.get_item("A1"))  # {'name': 'Coke', 'quantity': 15}
+
+# Remove an item
+vm.remove_item("A1")
+print(vm.get_item("A1"))  # None
+
+"""
 
 from flask import (
     Flask, render_template, request, redirect,
     url_for, session, flash, abort
 )
-
 app = Flask(__name__)
 # .\.venv\Scripts\Activate.ps1
 # Set these environment variables before running the app.
@@ -19,7 +104,7 @@ app.secret_key = os.environ.get("FLASK_SECRET_KEY")
 ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "bhusted")
 # Replace the placeholder with your generated hash. This sets it for the current PowerShell session only.
 
-# If having trouble: $env:ADMIN_PASSWORD_HASH = python -c "from getpass import getpass; from werkzeug.security import generate_password_hash; print(generate_password_hash(getpass('Enter admin password: ')))"
+# Password: $env:ADMIN_PASSWORD_HASH = python -c "from getpass import getpass; from werkzeug.security import generate_password_hash; print(generate_password_hash(getpass('Enter admin password: ')))"
 # if ($env:ADMIN_PASSWORD_HASH) { "Password hash is configured" } else { "Password hash is missing" }
 ADMIN_PASSWORD_HASH = os.environ.get("ADMIN_PASSWORD_HASH", "")
 
@@ -27,6 +112,37 @@ DATABASE = os.path.join(os.path.dirname(__file__), "bookings.db")
 
 STATUSES = ["Pending", "Approved", "Declined", "Completed", "Canceled"]
 
+# code to print list in terminal and dictionary entries of each person
+
+# #def printList(items):
+#     animals = ["dog", "cat"]
+#     animals.extend(items)
+#     return animals
+
+# # uses key-value pairs
+# def printDictionary(items):
+#     activities = {"pet": "dog", "activity": "snowshoveling"}
+#     activities.update(items)
+#     return activities
+
+# in index.html code is used to display the services offered by the business. The SERVICES list contains dictionaries with the name, description, and icon for each service. This allows for easy management and display of services on the website. The code looks the the dict with the name SERVICES
+SERVICES = [
+    {
+        "name": "Dog Sitting",
+        "description": "Reliable care, attention, feeding, and companionship for your dogs.",
+        "icon": "🐕"
+    },
+    {
+        "name": "Driveway Shoveling",
+        "description": "Help keeping your driveway clear during snowy weather.",
+        "icon": "❄️"
+    },
+    {
+        "name": "Other Local Help",
+        "description": "Additional neighborhood chores and assistance.",
+        "icon": "🏡"
+    }
+]
 
 def get_db():
     connection = sqlite3.connect(DATABASE)
@@ -90,7 +206,9 @@ def admin_required(view):
 
 @app.route("/")
 def index():
-    return render_template("index.html", today=date.today().isoformat())
+    return render_template("index.html", today=date.today().isoformat(),
+        services=SERVICES
+        )
 
 
 @app.route("/book", methods=["POST"])

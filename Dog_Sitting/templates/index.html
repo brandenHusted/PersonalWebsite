@@ -144,6 +144,23 @@
       <p class="eyebrow">DOG SITTING · SNOW SHOVELING · LOCAL HELP</p>
       <h1>How can I help?</h1>
     </section>
+    <section class="services-section">
+      <h2>Services I Offer</h2>
+  
+      <div class="services-container">
+          {% for service in services %}
+              <div class="service-card">
+                  <div class="service-icon">
+                      {{ service.icon }}
+                  </div>
+  
+                  <h3>{{ service.name }}</h3>
+  
+                  <p>{{ service.description }}</p>
+              </div>
+          {% endfor %}
+      </div>
+  </section>
     <p>
       Send a request with the details and preferred time. I’ll review it
       and contact you to confirm whether I’m available.
@@ -160,6 +177,7 @@
             <option value="Driveway shoveling">Driveway shoveling</option>
             <option value="Other local help">Other local help</option>
           </select>
+         
         </div>
 
         <div class="two-columns">
@@ -291,5 +309,6 @@
 
     <footer>Thanks for supporting neighborhood services!</footer>
   </main>
+  
 </body>
 </html>
